@@ -1,0 +1,12 @@
+# Arquivos temporários do Windows e do Office
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+
+# Editores e outros sistemas
+.DS_Store
+.vscode/
+.idea/
+.obsidian/
