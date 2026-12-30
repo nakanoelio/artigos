@@ -1,14 +1,13 @@
 # Artigos
 
-Coletânea de artigos sobre inteligência artificial, direito e proteção de dados, escritos por Elio Nakano e Alessandra Lucco. Cada artigo está disponível em Markdown e em PDF.
+Coletânea de artigos. Cada artigo está disponível em Markdown e em PDF.
 
 Os textos também são publicados em [nakanoelio.ia.br/artigos](https://nakanoelio.ia.br/artigos.html).
 
-## Índice
+## Temas
 
 - [Inteligência Artificial](#inteligência-artificial)
 - [Proteção de Dados](#proteção-de-dados)
-- [A ser publicado](#a-ser-publicado)
 - [Organização do repositório](#organização-do-repositório)
 - [Como adicionar um artigo](#como-adicionar-um-artigo)
 - [Sobre os autores](#sobre-os-autores)
@@ -32,7 +31,7 @@ O que acontece quando a IA escalada para fiscalizar outros agentes também falha
 
 Se a IA ainda não roubou, ela está a caminho. O artigo mostra quais tarefas os agentes de IA já assumem e onde continua o valor humano, como conquistar a confiança do cliente e aprender a comandar as IAs.
 
-[Ler o texto](Quem%20Roubou%20o%20meu%20Trablho/Quem%20Roubou%20o%20meu%20Trablho.md) | [PDF](Quem%20Roubou%20o%20meu%20Trablho/Quem%20Roubou%20o%20meu%20Trablho.pdf) | [LinkedIn](https://lnkd.in/p/dzHiZvCC)
+[Ler o texto](Quem%20Roubou%20o%20meu%20Trablho/Quem%20Roubou%20o%20meu%20Trablho.md) | [PDF](Quem%20Roubou%20o%20meu%20Trablho/Quem%20Roubou%20o%20meu%20Trablho.pdf)
 
 ### O agente de IA na cadeira do acionista
 
@@ -40,7 +39,7 @@ Se a IA ainda não roubou, ela está a caminho. O artigo mostra quais tarefas os
 
 E se os agentes de IA passassem a participar, de fato, das assembleias gerais? O artigo discute o que poderia dar errado e como a IA desafia as regras e os padrões aos quais estamos acostumados.
 
-[Ler o texto](O_agente_de_IA_na_cadeira_do_acionista/O_agente_de_IA_na_cadeira_do_acionista.md) | [PDF](O_agente_de_IA_na_cadeira_do_acionista/O_agente_de_IA_na_cadeira_do_acionista.pdf) | [LinkedIn](https://lnkd.in/p/dWdu6vdy)
+[Ler o texto](O_agente_de_IA_na_cadeira_do_acionista/O_agente_de_IA_na_cadeira_do_acionista.md) | [PDF](O_agente_de_IA_na_cadeira_do_acionista/O_agente_de_IA_na_cadeira_do_acionista.pdf) 
 
 ## Proteção de Dados
 
@@ -50,11 +49,7 @@ E se os agentes de IA passassem a participar, de fato, das assembleias gerais? O
 
 Se um conteúdo está na internet, a IA pode usá-lo livremente? O artigo discute a diferença entre público e privado, direitos autorais e dados pessoais, e conclui que ter acesso a uma informação não anula sua finalidade original.
 
-[Ler o texto](Nem_toda_informacao_que_esteja_publica_e_publica/Nem_toda_informacao_que_esteja_publica_e_publica.md) | [PDF](Nem_toda_informacao_que_esteja_publica_e_publica/Nem_toda_informacao_que_esteja_publica_e_publica.pdf) | [LinkedIn](https://lnkd.in/p/eFnp2vjS)
-
-## A ser publicado
-
-- **Agente de IA e Responsabilidade:** quando os agentes de IA tomam decisões fora do escopo original das ordens iniciais.
+[Ler o texto](Nem_toda_informacao_que_esteja_publica_e_publica/Nem_toda_informacao_que_esteja_publica_e_publica.md) | [PDF](Nem_toda_informacao_que_esteja_publica_e_publica/Nem_toda_informacao_que_esteja_publica_e_publica.pdf) 
 
 ## Organização do repositório
 
@@ -71,22 +66,9 @@ artigos/
     └── Titulo_do_artigo.pdf
 ```
 
-## Como adicionar um artigo
-
-1. Crie uma pasta com o título do artigo, de preferência sem espaços nem acentos (por exemplo, `Agente_de_IA_e_Responsabilidade`).
-2. Coloque nela o arquivo `.md` e o `.pdf` com o mesmo nome da pasta.
-3. Acrescente o artigo neste README, no topo da seção correspondente, com autoria, mês de publicação, resumo e links.
-4. Envie as alterações ao GitHub:
-
-```powershell
-git add .
-git commit -m "Adiciona artigo: Título do artigo"
-git push
-```
-
 ## Sobre os autores
 
-**Elio Nakano** é advogado societário, com experiência em finanças estruturadas, mercado de capitais e M&A. Atua com inteligência artificial, agentes de IA, recuperação de informação e governança e compliance de IA e privacidade de dados. Saiba mais em [Sobre mim](https://nakanoelio.ia.br/sobremim.html).
+**Elio Nakano** é advogado de mercado de capitais e M&A, com experiência em finanças estruturadas, governança e compliance. Atua com inteligência artificial, agentes de IA e análise de dados. Saiba mais em [Sobre mim](https://nakanoelio.ia.br/sobremim.html).
 
 **Alessandra Lucco** é coautora e revisora dos artigos desta coletânea. Conheça seu trabalho em [alessandralucco.com.br](https://alessandralucco.com.br/).
 
